@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){let items=db.value.split('\n');res.innerText='Top result: '+(items[0]||'none');}

@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Dimensions: '+v.value.split(',').length;}

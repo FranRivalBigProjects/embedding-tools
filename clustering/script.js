@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Clusters (approx): '+Math.ceil(v.value.split('\n').length/3);}
